@@ -1,0 +1,15 @@
+Dockerfile
+.dockerignore
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+*.ipynb
+.git
+.gitignore
+.DS_Store
+Thumbs.db

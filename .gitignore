@@ -1,0 +1,26 @@
+# Python cache
+__pycache__
+*.py[cod]
+*.so
+*.egg-info/
+
+# Environments & secrets
+.venv/
+venv/
+env/
+ENV/
+*.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build & logs
+dist/
+build/
+*.log
+
